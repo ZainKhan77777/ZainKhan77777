@@ -11,15 +11,15 @@
 
 <p align="center">
   <a href="https://zeeagentics.vercel.app"><img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/zainkhan7"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/zain-khan-fullstack/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://www.upwork.com/freelancers/~0165577caaed4e29e7"><img src="https://img.shields.io/badge/Upwork-6FDA44?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork"/></a>
   <a href="mailto:mzainkhan51@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Open_to-Full_time_%26_Contract_Roles-2ea44f?style=flat-square" alt="Open to work"/>
-  <img src="https://img.shields.io/badge/Based_in-Karachi,_PK-informational?style=flat-square" alt="Location"/>
-  <img src="https://img.shields.io/badge/Working-Remote_%7C_Any_Timezone-informational?style=flat-square" alt="Remote"/>
+  <img src="https://img.shields.io/badge/Working-Remote_%7C_Worldwide-informational?style=flat-square" alt="Remote"/>
+  <img src="https://img.shields.io/badge/Timezone-Flexible-informational?style=flat-square" alt="Timezone"/>
 </p>
 
 ---
