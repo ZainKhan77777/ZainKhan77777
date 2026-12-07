@@ -30,7 +30,9 @@ Software Engineer at **Geeks of Kolachi**, building production SaaS, ERP and POS
 
 I own features end to end: React and Next.js on the front, NestJS APIs and data modelling behind them, Docker deployment, and the production issues that come after. Some of what I've shipped runs entirely on-premises with zero cloud dependency, because the client's data could not leave their building.
 
-**What I'm good at:** multi-tenant architecture with tenant isolation · role-based access control · offline-first PWA sync · Shopify, Stripe and Instacart integrations · self-hosted and Dockerised deployments · turning manual workflows into software.
+A growing part of my work is **LLM-powered product** — building AI features that users actually rely on rather than demo. On HeyMio I built the AI tutoring layer: conversational tutoring, an image-to-solution pipeline where a student photographs homework and gets a worked explanation, and prompt design that walks a student through the reasoning instead of handing over the answer. I've shipped similar AI surfaces on Picept AI and Popzi.
+
+**What I'm good at:** multi-tenant architecture with tenant isolation · role-based access control · LLM integration and prompt design · offline-first PWA sync · Shopify, Stripe and Instacart integrations · self-hosted and Dockerised deployments · turning manual workflows into software.
 
 ---
 
@@ -45,6 +47,7 @@ I own features end to end: React and Next.js on the front, NestJS APIs and data 
 | **[Stratagem IMS](https://stratagemims.com)** | Shopify-native supply chain & inventory SaaS — live on the [Shopify App Store](https://apps.shopify.com/stratagem-ims) with a 5.0 rating, 50+ users | Full-stack — purchasing & supplier modules, Shopify OAuth + webhooks, landed-cost logic | Next.js · NestJS · Shopify API |
 | **[Papel](https://papel.solutions)** | Secure multi-tenant SaaS for confidential document workflows, deployed fully on-premises | Full-stack — co-architected tenant isolation, RBAC, subscription licensing | React · NestJS · MongoDB · MinIO · Docker |
 | **On-Prem S3 Object Storage** | S3-compatible object storage platform running on the client's own server, zero cloud dependency | Full-stack — built the entire frontend and backend, containerised the deployment | React · NestJS · Garage (S3) · Docker |
+| **[HeyMio](https://heymio.ro)** | AI tutoring assistant for school students — conversational tutoring, photo-based homework help, generated exercises and lesson walkthroughs, mapped to the national curriculum. Also on [Google Play](https://play.google.com/store/apps/details?id=com.heymio.app) | Full-stack — LLM integration, prompt and conversation design, image-to-solution pipeline, web platform and APIs | Next.js · Node · LLM APIs |
 | **[Ding Easy](https://ding-easy.com)** | Meal planning & grocery commerce — [customer app](https://app.ding-easy.com) and [admin portal](https://admin.ding-easy.com) | Full-stack — built both portals and the APIs behind them, Instacart integration | Next.js · NestJS · MongoDB |
 | **[Picept AI](https://www.picept.ai)** | AI platform for visual intelligence | Full-stack — product surfaces and API integration | Next.js · TypeScript |
 | **[Oro Impact](https://www.oroimpact.com)** | Impact measurement & reporting — [web app](https://apps.oroimpact.com) | Full-stack — feature development across app and API | Next.js · Node |
@@ -52,7 +55,6 @@ I own features end to end: React and Next.js on the front, NestJS APIs and data 
 | **[Staffviora](https://staffviora.com)** | Staffing & workforce management platform | Full-stack — delivered end to end | Next.js · Node · MongoDB |
 | **Popzi** | AI tutor platform where users learn interactively | Full-stack — built the product end to end | Next.js · NestJS · MongoDB |
 | **[VanHop](https://vanhop-app.vercel.app)** | Van rental & booking system | Full-stack — solo build, frontend to database | Next.js · MongoDB |
-| **[HeyMio](https://heymio.ro)** | SaaS platform with a companion [Android app](https://play.google.com/store/apps/details?id=com.heymio.app) | Full-stack — web platform and supporting APIs | Next.js · Node |
 
 ---
 
@@ -87,6 +89,11 @@ I own features end to end: React and Next.js on the front, NestJS APIs and data 
 ![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white)
 ![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=flat-square&logo=shopify&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+
+**AI** &nbsp;
+![LLM Integration](https://img.shields.io/badge/LLM_Integration-412991?style=flat-square&logo=openai&logoColor=white)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-412991?style=flat-square)
+![Vision](https://img.shields.io/badge/Image_to_Solution_Pipelines-412991?style=flat-square)
 
 ---
 
