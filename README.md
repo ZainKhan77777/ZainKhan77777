@@ -101,14 +101,14 @@ Increasingly that work is AI-facing — on HeyMio I built the LLM tutoring layer
 
 > Share of my production work by stack, across the platforms listed above.
 
-| Core stack | | Share |
+| Core stack | Share | |
 |---|---|---|
-| ![TypeScript](https://img.shields.io/badge/TypeScript_·_React_·_Next.js-3178C6?style=flat-square) | `████████████████████████` | **40%** |
-| ![NestJS](https://img.shields.io/badge/NestJS_·_Node.js_·_REST_APIs-E0234E?style=flat-square) | `████████████████` | **26%** |
-| ![Databases](https://img.shields.io/badge/MongoDB_·_PostgreSQL_·_MySQL-47A248?style=flat-square) | `████████` | **14%** |
-| ![AI](https://img.shields.io/badge/LLM_·_AI_Integration-412991?style=flat-square) | `█████` | **8%** |
-| ![Flutter](https://img.shields.io/badge/Flutter_·_Dart-02569B?style=flat-square) | `████` | **7%** |
-| ![Infra](https://img.shields.io/badge/Docker_·_Self--hosted_Infra-2496ED?style=flat-square) | `███` | **5%** |
+| **TypeScript · React · Next.js** | ![40](https://img.shields.io/badge/%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80-3178C6?style=flat-square) | **40%** |
+| **NestJS · Node.js · REST APIs** | ![26](https://img.shields.io/badge/%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80-E0234E?style=flat-square) | **26%** |
+| **MongoDB · PostgreSQL · MySQL** | ![14](https://img.shields.io/badge/%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80-47A248?style=flat-square) | **14%** |
+| **LLM · AI Integration** | ![8](https://img.shields.io/badge/%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80-412991?style=flat-square) | **8%** |
+| **Flutter · Dart** | ![7](https://img.shields.io/badge/%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80-02569B?style=flat-square) | **7%** |
+| **Docker · Self-hosted Infra** | ![5](https://img.shields.io/badge/%E2%A0%80%E2%A0%80%E2%A0%80-2496ED?style=flat-square) | **5%** |
 
 ---
 
