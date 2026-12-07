@@ -30,7 +30,7 @@ Software Engineer at **Geeks of Kolachi**, building production SaaS, ERP and POS
 
 I own features end to end: React and Next.js on the front, NestJS APIs and data modelling behind them, Docker deployment, and the production issues that come after. Some of what I've shipped runs entirely on-premises with zero cloud dependency, because the client's data could not leave their building.
 
-A growing part of my work is **LLM-powered product** — building AI features that users actually rely on rather than demo. On HeyMio I built the AI tutoring layer: conversational tutoring, an image-to-solution pipeline where a student photographs homework and gets a worked explanation, and prompt design that walks a student through the reasoning instead of handing over the answer. I've shipped similar AI surfaces on Picept AI and Popzi.
+Increasingly that work is AI-facing — on HeyMio I built the LLM tutoring layer, including an image-to-solution pipeline for photographed homework, and shipped AI features on Picept AI and Popzi.
 
 **What I'm good at:** multi-tenant architecture with tenant isolation · role-based access control · LLM integration and prompt design · offline-first PWA sync · Shopify, Stripe and Instacart integrations · self-hosted and Dockerised deployments · turning manual workflows into software.
 
