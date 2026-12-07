@@ -6,7 +6,7 @@
 
 <p align="center">
   I build the systems businesses run on every day — POS, ERP, multi-tenant SaaS and AI products.<br/>
-  3+ years, 12+ platforms shipped to production.
+  3+ years &nbsp;·&nbsp; 50+ platforms shipped to production.
 </p>
 
 <p align="center">
@@ -26,11 +26,11 @@
 
 ## About
 
-Software Engineer at **Geeks of Kolachi**, where I work on production SaaS used by real businesses — not demos or MVPs. My day-to-day is taking a messy business requirement (multi-branch inventory, tenant isolation, payment reconciliation) and shipping it as something that holds up under real load and real users.
+Software Engineer at **Geeks of Kolachi**, building production SaaS, ERP and POS platforms used by real businesses — not demos or MVPs. My day-to-day is taking a messy business requirement (multi-branch inventory, tenant isolation, offline terminals, payment reconciliation) and shipping it as something that holds up under real load and real users.
 
-Started frontend-heavy in React and Next.js, now I own features end to end: API design in NestJS, data modelling in MongoDB and PostgreSQL, deployment, and the production issues that come after.
+I own features end to end: React and Next.js on the front, NestJS APIs and data modelling behind them, Docker deployment, and the production issues that come after. Some of what I've shipped runs entirely on-premises with zero cloud dependency, because the client's data could not leave their building.
 
-**What I'm good at:** multi-tenant architecture · role-based access control · Shopify & Stripe integrations · turning legacy/manual workflows into software · owning a feature from spec to production.
+**What I'm good at:** multi-tenant architecture with tenant isolation · role-based access control · offline-first PWA sync · Shopify, Stripe and Instacart integrations · self-hosted and Dockerised deployments · turning manual workflows into software.
 
 ---
 
@@ -41,18 +41,18 @@ Started frontend-heavy in React and Next.js, now I own features end to end: API 
 
 | Product | What it does | My role | Stack |
 |---|---|---|---|
-| **[OctaPOS](https://octapos.net)** | POS + ERP for retail: multi-branch inventory, invoicing, real-time reporting | Core full-stack dev — POS flows, ERP modules, reporting | Next.js · NestJS · PostgreSQL |
-| **[Stratagem IMS](https://stratagemims.com)** | Inventory management with a published [Shopify app](https://apps.shopify.com/stratagem-ims) | Full-stack — Shopify integration, sync engine | Next.js · Node · MongoDB |
-| **[Ding Easy](https://ding-easy.com)** | Food ordering & delivery — customer app, admin panel, backend | Full-stack across all three surfaces | Next.js · NestJS · MongoDB |
-| **[Bevera Solutions](https://www.beverasolutions.com)** | Beverage business analytics — [insights dashboard](https://insights.beverasolutions.com) | Frontend lead + dashboard data layer | React · Next.js · Charts |
-| **[Papel Solutions](https://www.papel.solutions)** | Multi-tenant SaaS for business operations | Full-stack, tenant isolation & RBAC | Next.js · Node · MongoDB |
-| **[Picept AI](https://www.picept.ai)** | AI platform for visual intelligence | Frontend + API integration | Next.js · TypeScript |
-| **[Oro Impact](https://www.oroimpact.com)** | Impact measurement & reporting — [web app](https://apps.oroimpact.com) | Full-stack features | Next.js · Node |
-| **[HeyMio](https://heymio.ro)** | SaaS product site & platform | Frontend | Next.js · Tailwind |
-| **[DoSomethingElse AI](https://www.dosomethingelse.ai)** | AI product platform | Frontend | Next.js · Tailwind |
-| **[SMC Italia](https://www.smcitalia.org)** | Corporate site for an Italian organisation | Frontend | Next.js · Tailwind |
-| **VanHop** | Van rental & booking system | Full-stack, solo build | Next.js · MongoDB |
-| **Staffviora** | Staffing & recruitment platform | Full-stack | Next.js · Node |
+| **[OctaPOS](https://octapos.net)** | Modular POS + ERP for retail and restaurants — [POS](https://pos.octapos.net) and [ERP](https://erp.octapos.net), used by 40+ users across branches | Full-stack — POS floor ops, ERP inventory & production, offline-first PWA sync, KPI dashboards | Next.js · NestJS · PostgreSQL |
+| **[Stratagem IMS](https://stratagemims.com)** | Shopify-native supply chain & inventory SaaS — live on the [Shopify App Store](https://apps.shopify.com/stratagem-ims) with a 5.0 rating, 50+ users | Full-stack — purchasing & supplier modules, Shopify OAuth + webhooks, landed-cost logic | Next.js · NestJS · Shopify API |
+| **[Papel](https://papel.solutions)** | Secure multi-tenant SaaS for confidential document workflows, deployed fully on-premises | Full-stack — co-architected tenant isolation, RBAC, subscription licensing | React · NestJS · MongoDB · MinIO · Docker |
+| **On-Prem S3 Object Storage** | S3-compatible object storage platform running on the client's own server, zero cloud dependency | Full-stack — built the entire frontend and backend, containerised the deployment | React · NestJS · Garage (S3) · Docker |
+| **[Ding Easy](https://ding-easy.com)** | Meal planning & grocery commerce — [customer app](https://app.ding-easy.com) and [admin portal](https://admin.ding-easy.com) | Full-stack — built both portals and the APIs behind them, Instacart integration | Next.js · NestJS · MongoDB |
+| **[Picept AI](https://www.picept.ai)** | AI platform for visual intelligence | Full-stack — product surfaces and API integration | Next.js · TypeScript |
+| **[Oro Impact](https://www.oroimpact.com)** | Impact measurement & reporting — [web app](https://apps.oroimpact.com) | Full-stack — feature development across app and API | Next.js · Node |
+| **[Bevera Solutions](https://www.beverasolutions.com)** | Beverage business analytics — [insights dashboard](https://insights.beverasolutions.com) | Full-stack — dashboard and its data layer | React · Next.js · Node |
+| **[Staffviora](https://staffviora.com)** | Staffing & workforce management platform | Full-stack — delivered end to end | Next.js · Node · MongoDB |
+| **Popzi** | AI tutor platform where users learn interactively | Full-stack — built the product end to end | Next.js · NestJS · MongoDB |
+| **[VanHop](https://vanhop-app.vercel.app)** | Van rental & booking system | Full-stack — solo build, frontend to database | Next.js · MongoDB |
+| **[HeyMio](https://heymio.ro)** | SaaS platform with a companion [Android app](https://play.google.com/store/apps/details?id=com.heymio.app) | Full-stack — web platform and supporting APIs | Next.js · Node |
 
 ---
 
@@ -64,22 +64,26 @@ Started frontend-heavy in React and Next.js, now I own features end to end: API 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white)
+![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white)
 
 **Backend** &nbsp;
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
 ![REST](https://img.shields.io/badge/REST_APIs-005571?style=flat-square)
+![RBAC](https://img.shields.io/badge/RBAC_%26_Multi--Tenant-4B5563?style=flat-square)
 
 **Data** &nbsp;
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 
 **Platform & Integrations** &nbsp;
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![MinIO](https://img.shields.io/badge/MinIO_%2F_S3-C72E49?style=flat-square&logo=minio&logoColor=white)
 ![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white)
 ![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=flat-square&logo=shopify&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
@@ -89,23 +93,24 @@ Started frontend-heavy in React and Next.js, now I own features end to end: API 
 ## Experience
 
 **Software Engineer** — Geeks of Kolachi &nbsp;·&nbsp; *Sep 2024 – Present*
-Building and maintaining production SaaS, POS and ERP platforms for international clients. Own features end to end across frontend, API and database.
+Ship production frontends and NestJS APIs across multiple live client products. Shipped OctaPOS (modular POS + ERP, 40+ users), co-architected Papel's on-premises multi-tenant platform, architected Stratagem IMS's purchasing and forecasting modules, and built an S3-compatible object storage platform deployed on a client's own server.
 
-**Full Stack Developer** — M-Tech &nbsp;·&nbsp; *Jun 2024 – Aug 2024*
+**Mobile Developer (Flutter)** — M-Tech &nbsp;·&nbsp; *Jun 2024 – Aug 2024*
+Delivered a cross-platform Android and iOS school management app in Flutter, owning both UI and backend logic.
 
-**Full Stack Developer / Project Lead** — Al Rahim Textile Industries &nbsp;·&nbsp; *Aug 2023 – May 2024*
-Led internal tooling that replaced manual textile-operations workflows.
+**Full Stack Developer** — Al-Rahim Textile Industries &nbsp;·&nbsp; *Aug 2023 – Jun 2024*
+Led a Supplier Evaluation system end to end: Next.js web module, Flutter mobile app, and a PHP/MySQL backend deployed to a production on-premises server.
 
 **Freelance Full Stack Developer** &nbsp;·&nbsp; *Apr 2023 – Present*
-Independent client work on Upwork and direct contracts.
+Web platforms for local and international clients, including Staffviora and Popzi.
 
-**B.E. Computer Systems Engineering** — Dawood University of Engineering & Technology, 2020–2024
+**B.E. Computer Systems Engineering** — Dawood University of Engineering & Technology, 2020–2024 &nbsp;·&nbsp; CGPA 3.65/4.00
 
 ---
 
 ## Currently
 
-Deepening backend work — NestJS service architecture, PostgreSQL query performance, and clean API design for multi-tenant systems. Open to teams building real products where I can own features end to end.
+Deepening backend work — NestJS service architecture, query performance, and clean API design for multi-tenant systems. Open to teams building real products where I can own features end to end.
 
 ---
 
