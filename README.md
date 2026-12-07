@@ -97,20 +97,6 @@ Increasingly that work is AI-facing — on HeyMio I built the LLM tutoring layer
 
 ---
 
-## Languages I Ship In
-
-> Across the production platforms listed above. Most of this code lives in private repositories, so GitHub's own language stats don't reflect it.
-
-| Language | Share | |
-|---|---|---|
-| **TypeScript** | ![46](https://img.shields.io/badge/%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80-3178C6?style=flat-square) | **46%** |
-| **JavaScript** | ![24](https://img.shields.io/badge/%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80-F7DF1E?style=flat-square) | **24%** |
-| **SQL** | ![11](https://img.shields.io/badge/%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80-336791?style=flat-square) | **11%** |
-| **Dart** | ![11](https://img.shields.io/badge/%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80-0175C2?style=flat-square) | **11%** |
-| **PHP** | ![8](https://img.shields.io/badge/%E2%A0%80%E2%A0%80-777BB4?style=flat-square) | **8%** |
-
----
-
 ## Experience
 
 **Software Engineer** — Geeks of Kolachi &nbsp;·&nbsp; *Sep 2024 – Present*
