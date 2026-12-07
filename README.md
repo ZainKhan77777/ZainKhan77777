@@ -78,7 +78,7 @@ Started frontend-heavy in React and Next.js, now I own features end to end: API 
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 
 **Platform & Integrations** &nbsp;
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white)
 ![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=flat-square&logo=shopify&logoColor=white)
@@ -103,12 +103,9 @@ Independent client work on Upwork and direct contracts.
 
 ---
 
-## GitHub Activity
+## Currently
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ZainKhan77777&show_icons=true&theme=github_dark&hide_border=true&count_private=true&include_all_commits=true&hide=issues" width="49%" alt="GitHub stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZainKhan77777&layout=compact&theme=github_dark&hide_border=true&langs_count=8" width="40%" alt="Top languages"/>
-</p>
+Deepening backend work — NestJS service architecture, PostgreSQL query performance, and clean API design for multi-tenant systems. Open to teams building real products where I can own features end to end.
 
 ---
 
