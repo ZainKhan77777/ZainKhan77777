@@ -97,18 +97,17 @@ Increasingly that work is AI-facing — on HeyMio I built the LLM tutoring layer
 
 ---
 
-## Where My Work Sits
+## Languages I Ship In
 
-> Share of my production work by stack, across the platforms listed above.
+> Across the production platforms listed above. Most of this code lives in private repositories, so GitHub's own language stats don't reflect it.
 
-| Core stack | Share | |
+| Language | Share | |
 |---|---|---|
-| **TypeScript · React · Next.js** | ![40](https://img.shields.io/badge/%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80-3178C6?style=flat-square) | **40%** |
-| **NestJS · Node.js · REST APIs** | ![26](https://img.shields.io/badge/%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80-E0234E?style=flat-square) | **26%** |
-| **MongoDB · PostgreSQL · MySQL** | ![14](https://img.shields.io/badge/%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80-47A248?style=flat-square) | **14%** |
-| **LLM · AI Integration** | ![8](https://img.shields.io/badge/%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80-412991?style=flat-square) | **8%** |
-| **Flutter · Dart** | ![7](https://img.shields.io/badge/%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80-02569B?style=flat-square) | **7%** |
-| **Docker · Self-hosted Infra** | ![5](https://img.shields.io/badge/%E2%A0%80%E2%A0%80%E2%A0%80-2496ED?style=flat-square) | **5%** |
+| **TypeScript** | ![46](https://img.shields.io/badge/%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80-3178C6?style=flat-square) | **46%** |
+| **JavaScript** | ![24](https://img.shields.io/badge/%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80-F7DF1E?style=flat-square) | **24%** |
+| **SQL** | ![11](https://img.shields.io/badge/%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80-336791?style=flat-square) | **11%** |
+| **Dart** | ![11](https://img.shields.io/badge/%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80-0175C2?style=flat-square) | **11%** |
+| **PHP** | ![8](https://img.shields.io/badge/%E2%A0%80%E2%A0%80-777BB4?style=flat-square) | **8%** |
 
 ---
 
