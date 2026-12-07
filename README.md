@@ -97,6 +97,21 @@ Increasingly that work is AI-facing — on HeyMio I built the LLM tutoring layer
 
 ---
 
+## Where My Work Sits
+
+> Share of my production work by stack, across the platforms listed above.
+
+| Core stack | | Share |
+|---|---|---|
+| ![TypeScript](https://img.shields.io/badge/TypeScript_·_React_·_Next.js-3178C6?style=flat-square) | `████████████████████████` | **40%** |
+| ![NestJS](https://img.shields.io/badge/NestJS_·_Node.js_·_REST_APIs-E0234E?style=flat-square) | `████████████████` | **26%** |
+| ![Databases](https://img.shields.io/badge/MongoDB_·_PostgreSQL_·_MySQL-47A248?style=flat-square) | `████████` | **14%** |
+| ![AI](https://img.shields.io/badge/LLM_·_AI_Integration-412991?style=flat-square) | `█████` | **8%** |
+| ![Flutter](https://img.shields.io/badge/Flutter_·_Dart-02569B?style=flat-square) | `████` | **7%** |
+| ![Infra](https://img.shields.io/badge/Docker_·_Self--hosted_Infra-2496ED?style=flat-square) | `███` | **5%** |
+
+---
+
 ## Experience
 
 **Software Engineer** — Geeks of Kolachi &nbsp;·&nbsp; *Sep 2024 – Present*
